@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block system folders (optional but recommended)
+Disallow: /admin/
+Disallow: /server/
+Disallow: /api/private/
+Disallow: /temp/
+Disallow: /config/
+
+# Sitemap for faster indexing
+Sitemap: https://techkyo.com/sitemap.xml
